@@ -11,3 +11,5 @@
 - Used Logistic Regression as the NLP baseline.
 - Used DistilBERT for transformer-based classification.
 - Used FastAPI to serve predictions.
+## Trained Model
+[Download model.safetensors](https://drive.google.com/drive/folders/1WxC3LeT4gxer0YObBWyAAdna68stnTO5?usp=drive_link)
