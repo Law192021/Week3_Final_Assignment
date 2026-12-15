@@ -1,0 +1,5 @@
+BERT is an encoder-based transformer model.
+BERT understands text using bidirectional context.
+GPT is a decoder-based transformer model.
+GPT generates text by predicting the next token.
+I would use BERT for customer support ticket classification because it is suitable for understanding and classifying input text.
